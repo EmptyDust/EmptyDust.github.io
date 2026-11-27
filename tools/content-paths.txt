@@ -5,7 +5,6 @@ source/about
 source/categories
 source/cookies
 source/copyright
-source/essay
 source/index
 source/link
 source/fcircle
