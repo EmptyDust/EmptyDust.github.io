@@ -1,0 +1,703 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"><title>2026-10-14：408 出题、题面修订与练习台适配复盘 | Fengling's Blog</title><meta name="keywords" content="操作系统,考研,408,错题复盘,数据结构,计算机组成原理,计算机网络"><meta name="author" content="风铃夜行"><meta name="copyright" content="风铃夜行"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#f7f9fe"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-touch-fullscreen" content="yes"><meta name="apple-mobile-web-app-title" content="2026-10-14：408 出题、题面修订与练习台适配复盘"><meta name="application-name" content="2026-10-14：408 出题、题面修订与练习台适配复盘"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="#f7f9fe"><meta property="og:type" content="article"><meta property="og:title" content="2026-10-14：408 出题、题面修订与练习台适配复盘"><meta property="og:url" content="https://emptydust.github.io/2026/10/14/study-2026-10-14-dc7a31e1/index.html"><meta property="og:site_name" content="Fengling's Blog"><meta property="og:description" content="按原记录整理学习进度、练习反馈与后续安排。文中的日期和掌握状态以当时记录为准；训练估分仅作复盘参考。"><meta property="og:locale" content="zh-CN"><meta property="og:image" content="https://bu.dusays.com/2025/03/20/67dbbc5c11145.png"><meta property="article:author" content="风铃夜行"><meta property="article:tag"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://bu.dusays.com/2025/03/20/67dbbc5c11145.png"><meta name="description" content="按原记录整理学习进度、练习反馈与后续安排。文中的日期和掌握状态以当时记录为准；训练估分仅作复盘参考。"><link rel="shortcut icon" href="/favicon.ico"><link rel="canonical" href="https://emptydust.github.io/2026/10/14/study-2026-10-14-dc7a31e1/"><link rel="preconnect" href="//cdn.cbd.int"/><meta name="google-site-verification" content="xxx"/><meta name="baidu-site-verification" content="code-xxx"/><meta name="msvalidate.01" content="xxx"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.cbd.int/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.cbd.int/@fancyapps/ui@6.1.6/dist/fancybox/fancybox.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://npm.elemecdn.com/anzhiyu-theme-static@1.0.0/swiper/swiper.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  linkPageTop: {"enable":true,"title":"与数百名博主无限进步","addFriendPlaceholder":"昵称（请勿包含博客等字样）：\n网站地址（要求博客地址，请勿提交个人主页）：\n头像图片url（请提供尽可能清晰的图片，我会上传到我自己的图床）：\n描述：\n站点截图（可选）：\n"},
+  peoplecanvas: {"enable":true,"img":"https://upload-bbs.miyoushe.com/upload/2024/07/27/125766904/ba62475f396df9de3316a08ed9e65d86_5680958632268053399..png"},
+  postHeadAiDescription: {"enable":true,"gptName":"AnZhiYu","mode":"local","switchBtn":false,"btnLink":"https://afdian.net/item/886a79d4db6711eda42a52540025c377","randomNum":3,"basicWordCount":1000,"key":"xxxx","Referer":"https://xx.xx/"},
+  diytitle: {"enable":true,"leaveTitle":"w(ﾟДﾟ)w 不要走！再看看嘛！","backTitle":"♪(^∇^*)欢迎肥来！"},
+  LA51: undefined,
+  greetingBox: {"enable":true,"default":"晚上好👋","list":[{"greeting":"晚安😴","startTime":0,"endTime":5},{"greeting":"早上好鸭👋, 祝你一天好心情！","startTime":6,"endTime":9},{"greeting":"上午好👋, 状态很好，鼓励一下～","startTime":10,"endTime":10},{"greeting":"11点多啦, 在坚持一下就吃饭啦～","startTime":11,"endTime":11},{"greeting":"午安👋, 宝贝","startTime":12,"endTime":14},{"greeting":"🌈充实的一天辛苦啦！","startTime":14,"endTime":18},{"greeting":"19点喽, 奖励一顿丰盛的大餐吧🍔。","startTime":19,"endTime":19},{"greeting":"晚上好👋, 在属于自己的时间好好放松😌~","startTime":20,"endTime":24}]},
+  twikooEnvId: '',
+  commentBarrageConfig:undefined,
+  music_page_default: "nav_music",
+  root: '/',
+  preloader: {"source":3},
+  friends_vue_info: {"apiurl":null},
+  navMusic: true,
+  mainTone: undefined,
+  authorStatus: {"skills":["🤖️ 数码科技爱好者","🔍 分享与热心帮助","🏃 脚踏实地行动派","🧱 团队小组发动机"]},
+  algolia: undefined,
+  localSearch: {"path":"/search.json","preload":true,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"简","rightMenuMsgToTraditionalChinese":"转为繁体","rightMenuMsgToSimplifiedChinese":"转为简体"},
+  noticeOutdate: {"limitDay":365,"position":"top","messagePrev":"It has been","messageNext":"days since the last update, the content of the article may be outdated."},
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":330},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    simplehomepage: true,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"copy":true,"copyrightEbable":false,"limitCount":50,"languages":{"author":"作者: 风铃夜行","link":"链接: ","source":"来源: Fengling's Blog","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。","copySuccess":"复制成功，复制和转载请标注本文地址"}},
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"你已切换为繁体","cht_to_chs":"你已切换为简体","day_to_night":"你已切换为深色模式","night_to_day":"你已切换为浅色模式","bgLight":"#425AEF","bgDark":"#1f1f1f","position":"top-center"},
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.cbd.int/flickr-justified-gallery@2.2.0/dist/fjGallery.min.js',
+      css: 'https://cdn.cbd.int/flickr-justified-gallery@2.2.0/dist/fjGallery.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false,
+  shortcutKey: {"enable":true,"delay":100,"shiftDelay":200},
+  autoDarkmode: true
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  configTitle: 'Fengling\'s Blog',
+  title: '2026-10-14：408 出题、题面修订与练习台适配复盘',
+  postAI: '',
+  pageFillDescription: '出题本身的心得, 实际题面与显示修改, 网络综合题专项核查的补记, 网站和适配的记录在哪里, 作答链路的事实与改进, 已补齐与后续执行, 学习计划为何需要长期化以及怎样修正按原记录整理学习进度练习反馈与后续安排文中的日期和掌握状态以当时记录为准训练估分仅作复盘参考原题图片答卷和本地归档附件未随本文发布学习日志总目录记录对象道单选与道综合分原创专题训练它不是正式分模拟卷偏难为命题者定性判断无考生样本校准评分为训练估分用户已反馈本轮全部内容已学习并理解后续按学习计划做间隔复测和新覆盖本次补记核对了现存题库生成校核脚本设计说明网页代码分阶段验收和原尺寸截图网站验收早已保存在项目本地资料中但上一版学习日志计划没有整理入口和执行经验这是记录的缺项文档整理阶段没有重新运行全站浏览器验收改动网站代码或重交真实答卷下面的已验证指各报告记录的检查阶段另补记本会话此前完成的网络综合题专项检查出题本身的心得本轮观察下一次怎么做广覆盖需要具体到推理动作本轮结合辨析状态追踪算法与计算比少数模板换数字更能暴露局部缺口内部蓝图写子能力动作近期重复情况多数练习拓展或迁移少量间隔复测不把所有题继续集中于本轮三道综合题同时含非关键活动并列关键路径及压缩后另一瓶颈算法小问还需要一般边界不只校核给定图的数值内部测试最长路更新时计数重置相等累加和单事件图边表或样例不能直接透露关键路径流水题答案强烈依赖旁路位置时序写存完成时刻和停顿规则明示实例模型独立重画时序既核对总周期也核对各段不能把常见处理器习惯偷偷当成这台机器的条件稀疏文件题混合容量物理占用读取截断和再写状态接续与单位容易成为阅读负担把参数初态规则和设问分开明确分问引用状态出题者先按数据块各层索引分别列账避免逻辑长度与实际占用混算题数据与题纯验证的是不同情境用户两者表现也不同诊断具体情境重复考同一规则时注意后题显式说明可能提示前题整卷定稿前检查题间信息泄露综合题发生前问错误后后面的公式和方法仍可能正确有些设问只求结果蓝图提前定义跟随分与等价解不重复扣同一错误不因未另写题面未要求的中间量降分取材参考往年真题的材料动作和条件详略并不意味着原创题获得官方难度或官方细则背书设计说明使用的重排材料公开大纲承载页面和协议原文各有用途年出版信息也不能替代目标年份大纲全文核验协议原文支持技术规则不能证明本次训练每一步的官方分值实际题面与显示修改以下修改据显示修订报告暂未公开及总验收报告暂未公开记录报告描述了变更内容没有完整保存每一阶段的旧题面故不虚构逐字的前后对照修改对象记录中的修改得到的经验与核验题两张表组织文件系统参数初始状态合并分配规则去掉纯数值代码框四个分问分段明确从初态开始接续截断排版与状态说明应一起整理记录仅改题干生成器与题库一致分配接续关系重查选项评分及其他题保留检查无错误及页面溢出题代码框中的上标改为公式用数学排版不能用代码框替代记录检查的底数指数和无渲染错误分问标题加粗分问标题后补空白避免标记原样显示校核源文本之外还要看最终页面尤其是与数学混排处作答区道单选隐藏文字图片等综合作答入口道综合保留适用入口界面按题型组织不让无用入口分散作答注意后续图片布局改版再移除语音和提示网络综合题专项核查的补记题目定位用户提出显示与正确性检查后本会话已在隔离环境检查桌面模拟窄屏补查的结构与页面尺寸两张表接口拓扑和四个分问完整未见页面横向溢出或控制台错误专项截图在会话内目视查看未另存文件不能将旧当作这次证据已按最终题面独立复算子网转发与首部序号及窗口快照并核对分蓝图对照和核验相关模型未发现会改变答案的错误记录见无答案的专项报告暂未公开题库与批改冻结快照逐字节一致未因本次核查修改题面评分或用户答卷表达边界应延续第问按独立状态快照理解不强行接续第问的时延模型若返回是条件设问不扩展为任何测试报文均必然收到差错后续可将快照优先关系写得更直接复杂拓扑用明确节点连线支持协议规则不支持官方评分或难度背书此次补记不表示当前服务器正在运行也不表示重新验收了所有网站功能本轮批改时题库快照与当前题库一致见归档清单暂未公开它能固定本次阅卷依据不能证明题库从创建以来没有任何修订以后影响答案的改动保存独立版本和变更说明纯显示修订也记录修改范围及作答保留情况网站和适配的记录在哪里记录已记录的检查范围使用时的边界题库与页面总验收暂未公开题分与题号答案评分校核桌面及模拟手机全部题材料检查代表性材料视觉检查快速作答保存恢复隔离试交卷交卷前不含答案评分蓝图并非逐题都有完整视觉截图不声称已验收打印不能凭报告中的运行中证明服务此刻仍运行显示与题修订暂未公开题型入口题公式题两表和状态引用窄屏检查更新缓存题干时保留草稿与计时属于分阶段修改不是一次检查覆盖所有后续界面状态答卷恢复暂未公开项单元回归切卷前保存返回刷新恢复历史选择新练习确认失败保留重试上传归属布局测试答卷隔离真实历史答卷没有删除或合并图片作答与布局暂未公开项单元检查拖拽粘贴选择多图原图字节与题号失败重试上传与交卷顺序去掉语音提示侧栏顺序收起计时仍运行视觉无页面溢出图片事件由浏览器执行不是完整的实体设备剪贴板兼容性矩阵没有网站或自动阅卷星标与计时暂未公开项单元回归星标过滤持久化且不计为作答每答卷计时刷新恢复换卷暂停重置确认交卷暂停页面检查星标是用户记号不是掌握状态计时是本地功能不等于经过校准的考试耗时证据说明和实现入口项目暂未公开前端暂未公开样式暂未公开服务端暂未公开上述自动测试数属于不同阶段不能简单相加称为最终版本互不重叠的测试总数已再次打开的历史原尺寸截图手机代码题暂未公开手机网络题暂未公开桌面证据还有代码题暂未公开数学题暂未公开这些是早期页面验收截图其中仍出现后来移除的语音入口图片布局改版以其后报告为依据不能把旧图当最新界面的截图截图可见窄屏表格拆分文字换行和代码容器代码长行在容器内需横向阅读因此页面不横向溢出不能代替所有指令与注释均可读的检查后续验收要操作局部滚动核对末列长行必要时缩短注释或调整材料布局不能仅把溢出隐藏作答链路的事实与改进本次真实本地资料的综合题四张原图来自聊天附件按题号内容人工关联后完成批改并原样归档均计已作答这个事实与网站上传功能在隔离测试中通过可以同时成立没有上传记录不足以证明用户当时在网站上传过也不足以判定网站上传损坏后续在交付与批改之间明确网站中保存原图及切题或并发保存不改变图片归属交卷确认实际上传已结束下载不把原图嵌入文件换设备批改携带整个答卷目录或附上原图路径与题号关联题库版本与评分蓝图也保留原图在聊天中补交时单独归档记录人工关联与来源批改既看文字也逐张打开原图不凭缩略图或空判未答发生缺项时核对原记录和图像区分遗漏识别不确定题意争议和真实知识错误不把网站归档问题转嫁成学习弱项已补齐与后续执行已将上述记录入口出题蓝图条件材料选择独立校核网页验收版本冻结和批改归档写进学习计划并同步出题约定已修正设计说明暂未公开中校核脚本的旧名称和仅聊天交付的过时范围保留初始阶段与后续网站交付的区分下一轮初稿先整理材料与状态引用定稿前检查题间提示交付前在隔离环境核对真实页面和保存链路每次报告写清版本视口检查方式及限制未重新验收实体手机系统剪贴板放大阅读或打印后续确有这些交付要求时按实际材料补验收不能自动标为通过本轮学习表现原始估分及理解反馈另见批改日志出题网站经验进入工作流程用户能力状态仍由后续独立作答更新学习计划为何需要长期化以及怎样修正用户进一步要求以后新窗口只通过学习计划即可出题和接续旧计划的问题不只是链接少能力表用裸题号定位证据含今日昨日本轮的隐含语境固定月日任务很快过期若只链接出题约定和网站报告接续者仍须重读多份材料才知道实际规则高响应比调度等证据没有进入能力表早期未验证能力仅藏在段落中此次修订将学习计划作为单一入口正文已完整写入当前阶段已理解与独立验证的区别无待续题的状态以及下一步能力任务队列材料全名日期路径和代号映射能力长期稳定题号只在所属材料下作为证据定位原项和状态保留追加项既有证据与独立缺口共项新增并非新做题数量不是覆盖率完整命题蓝图实例条件独立复算题间提示审查网站启动适配保存图片验收以及批改冻结和归档步骤相对复测节奏待续题答卷的登记格式每次更新必须补进正文的信息旧约定文件不再要求先读全部近期日志网站经验不能只写上传通过保存正常计划已明确原图保存于目录下载不含原图失败图片只在页面内存等待重试以及网站不会自动冻结新建答卷时的完整题库未来批改需要题目版本原图与题号关联不能仅有一个答案本次主要心得是题面组织影响读题成本不能把乱当难内容正确网页可读数据保存和阅卷证据完整是分别需要检查的事情长期计划也须记录可执行规则而不是某一次卷子的流水账历史日志继续保留详细原题与估分计划只保存能决定下次行动的能力证据和流程理解反馈不抹去历史历史错误也不能压住后来的独立正确已完成文档自查原项主状态均保留项无重复道选择题全部有能力证据定位题目分问对应现存题库三个相关文档的本地链接有效按继续短练再出专题卷网站启动与交付图片答卷批改题面修订复测后更新六个场景检查计划正文均有当前状态执行规则必要路径和下一动作只读计划足以确定流程执行时仍须读取实际题源题面与答卷不能用计划替代原始证据',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-11-27 21:00:00',
+  postMainColor: '',
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+      win.saveToLocal = {
+        set: (key, value, ttl) => {
+          if (ttl === 0) return
+          const now = Date.now()
+          const expiry = now + ttl * 86400000
+          const item = {
+            value,
+            expiry
+          }
+          localStorage.setItem(key, JSON.stringify(item))
+        },
+      
+        get: key => {
+          const itemStr = localStorage.getItem(key)
+      
+          if (!itemStr) {
+            return undefined
+          }
+          const item = JSON.parse(itemStr)
+          const now = Date.now()
+      
+          if (now > item.expiry) {
+            localStorage.removeItem(key)
+            return undefined
+          }
+          return item.value
+        }
+      }
+    
+      win.getScript = (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        script.onerror = reject
+        script.onload = script.onreadystatechange = function() {
+          const loadState = this.readyState
+          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+          script.onload = script.onreadystatechange = null
+          resolve()
+        }
+
+        Object.keys(attr).forEach(key => {
+          script.setAttribute(key, attr[key])
+        })
+
+        document.head.appendChild(script)
+      })
+    
+      win.getCSS = (url, id = false) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onerror = reject
+        link.onload = link.onreadystatechange = function() {
+          const loadState = this.readyState
+          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+          link.onload = link.onreadystatechange = null
+          resolve()
+        }
+        document.head.appendChild(link)
+      })
+    
+      win.activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#18171d')
+        }
+      }
+      win.activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f7f9fe')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          const isDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches
+          const isLightMode = window.matchMedia('(prefers-color-scheme: light)').matches
+          const isNotSpecified = window.matchMedia('(prefers-color-scheme: no-preference)').matches
+          const hasNoSupport = !isDarkMode && !isLightMode && !isNotSpecified
+
+          if (t === undefined) {
+            if (isLightMode) activateLightMode()
+            else if (isDarkMode) activateDarkMode()
+            else if (isNotSpecified || hasNoSupport) {
+              const now = new Date()
+              const hour = now.getHours()
+              const isNight = hour <= 6 || hour >= 18
+              isNight ? activateDarkMode() : activateLightMode()
+            }
+            window.matchMedia('(prefers-color-scheme: dark)').addListener(e => {
+              if (saveToLocal.get('theme') === undefined) {
+                e.matches ? activateDarkMode() : activateLightMode()
+              }
+            })
+          } else if (t === 'light') activateLightMode()
+          else activateDarkMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+      const detectApple = () => {
+        if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+          document.documentElement.classList.add('apple')
+        }
+      }
+      detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'"><meta name="generator" content="Hexo 8.1.1"><style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head><body data-type="anzhiyu"><div id="web_bg"></div><div id="an_music_bg"></div><div id="loading-box" onclick="document.getElementById(&quot;loading-box&quot;).classList.add(&quot;loaded&quot;)"><div class="loading-bg"><img class="loading-img nolazyload" alt="加载头像" src="https://npm.elemecdn.com/anzhiyu-blog-static@1.0.4/img/avatar.jpg"/><div class="loading-image-dot"></div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.getElementById('loading-box').classList.add("loaded");
+  },
+  initLoading: () => {
+    document.getElementById('loading-box').classList.remove("loaded")
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+setTimeout(function(){preloader.endLoading();},10000)
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.1.10/progress_bar/progress_bar.css"/><script async="async" src="https://cdn.cbd.int/pace-js@1.2.4/pace.min.js" data-pace-options="{ &quot;restartOnRequestAfter&quot;:false,&quot;eventLag&quot;:false}"></script><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><div id="nav-group"><span id="blog_name"><div class="back-home-button"><i class="anzhiyufont anzhiyu-icon-grip-vertical"></i><div class="back-menu-list-groups"><div class="back-menu-list-group"><div class="back-menu-list-title">网页</div><div class="back-menu-list"><a class="back-menu-item" target="_blank" rel="noopener" href="https://www.emptydust.com/" title="博客"><img class="back-menu-item-icon" src="/img/favicon.ico" alt="博客"/><span class="back-menu-item-text">博客</span></a></div></div><div class="back-menu-list-group"><div class="back-menu-list-title">项目</div><div class="back-menu-list"><a class="back-menu-item" target="_blank" rel="noopener" href="https://image.anheyu.com/" title="安知鱼图床"><img class="back-menu-item-icon" src="https://image.anheyu.com/favicon.ico" alt="安知鱼图床"/><span class="back-menu-item-text">安知鱼图床</span></a></div></div></div></div><a id="site-name" href="/" accesskey="h"><div class="title">Fengling's Blog</div><i class="anzhiyufont anzhiyu-icon-house-chimney"></i></a><div id="he-plugin-simple"></div><script>var WIDGET = {
+  "CONFIG": {
+    "modules": "0124",
+    "background": "2",
+    "tmpColor": "FFFFFF",
+    "tmpSize": "16",
+    "cityColor": "FFFFFF",
+    "citySize": "16",
+    "aqiColor": "E8D87B",
+    "aqiSize": "16",
+    "weatherIconSize": "24",
+    "alertIconSize": "18",
+    "padding": "10px 10px 10px 10px",
+    "shadow": "0",
+    "language": "auto",
+    "borderRadius": "20",
+    "fixed": "true",
+    "vertical": "top",
+    "horizontal": "left",
+    "left": "20",
+    "top": "7.1",
+    "key": "df245676fb434a0691ead1c63341cd94"
+  }
+}
+</script><link rel="stylesheet" href="https://widget.qweather.net/simple/static/css/he-simple.css?v=1.4.0"/><script src="https://widget.qweather.net/simple/static/js/he-simple.js?v=1.4.0"></script></span><div class="mask-name-container"><div id="name-container"><a id="page-name" href="javascript:anzhiyu.scrollToDest(0, 500)">PAGE_NAME</a></div></div><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 文章</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/archives/"><i class="anzhiyufont anzhiyu-icon-box-archive faa-tada" style="font-size: 0.9em;"></i><span> 隧道</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/categories/"><i class="anzhiyufont anzhiyu-icon-shapes faa-tada" style="font-size: 0.9em;"></i><span> 分类</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><i class="anzhiyufont anzhiyu-icon-tags faa-tada" style="font-size: 0.9em;"></i><span> 标签</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 友链</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/link/"><i class="anzhiyufont anzhiyu-icon-link faa-tada" style="font-size: 0.9em;"></i><span> 友人帐</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/fcircle/"><i class="anzhiyufont anzhiyu-icon-artstation faa-tada" style="font-size: 0.9em;"></i><span> 朋友圈</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/comments/"><i class="anzhiyufont anzhiyu-icon-envelope faa-tada" style="font-size: 0.9em;"></i><span> 留言板</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 我的</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/bangumis/"><i class="anzhiyufont anzhiyu-icon-bilibili faa-tada" style="font-size: 0.9em;"></i><span> 追番页</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 关于</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/about/"><i class="anzhiyufont anzhiyu-icon-paper-plane faa-tada" style="font-size: 0.9em;"></i><span> 关于本人</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/essay/"><i class="anzhiyufont anzhiyu-icon-lightbulb faa-tada" style="font-size: 0.9em;"></i><span> 闲言碎语</span></a></li></ul></div></div></div><div id="nav-right"><div class="nav-button" id="randomPost_button"><a class="site-page" onclick="toRandomPost()" title="随机前往一个文章" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-dice"></i></a></div><div class="nav-button" id="search-button"><a class="site-page social-icon search" href="javascript:void(0);" title="搜索🔍" accesskey="s"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span> 搜索</span></a></div><input id="center-console" type="checkbox"/><label class="widget" for="center-console" title="中控台" onclick="anzhiyu.switchConsole();"><i class="left"></i><i class="widget center"></i><i class="widget right"></i></label><div id="console"><div class="console-card-group-reward"><ul class="reward-all console-card"><li class="reward-item"><a href="https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/qrcode-weichat.png" target="_blank"><img class="post-qr-code-img" alt="微信" src="https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/qrcode-weichat.png"/></a><div class="post-qr-code-desc">微信</div></li><li class="reward-item"><a href="https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/qrcode-alipay.png" target="_blank"><img class="post-qr-code-img" alt="支付宝" src="https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/qrcode-alipay.png"/></a><div class="post-qr-code-desc">支付宝</div></li></ul></div><div class="console-card-group"><div class="console-card-group-left"><div class="console-card" id="card-newest-comments"><div class="card-content"><div class="author-content-item-tips">互动</div><span class="author-content-item-title"> 最新评论</span></div><div class="aside-list"><span>正在加载中...</span></div></div></div><div class="console-card-group-right"><div class="console-card tags"><div class="card-content"><div class="author-content-item-tips">兴趣点</div><span class="author-content-item-title">寻找你感兴趣的领域</span><div class="card-tags"><div class="item-headline"></div><div class="card-tag-cloud"><a href="/tags/408/" style="font-size: 1.05rem;">408<sup>12</sup></a><a href="/tags/homework/" style="font-size: 1.05rem;">homework<sup>1</sup></a><a href="/tags/icpc/" style="font-size: 1.05rem;">icpc<sup>2</sup></a><a href="/tags/note/" style="font-size: 1.05rem;">note<sup>1</sup></a><a href="/tags/os/" style="font-size: 1.05rem;">os<sup>3</sup></a><a href="/tags/%E5%85%AC%E5%BC%8F%E6%95%B4%E7%90%86/" style="font-size: 1.05rem;">公式整理<sup>3</sup></a><a href="/tags/%E5%A4%8D%E4%B9%A0%E6%96%B9%E6%B3%95/" style="font-size: 1.05rem;">复习方法<sup>8</sup></a><a href="/tags/%E5%A4%8D%E4%B9%A0%E8%AE%A1%E5%88%92/" style="font-size: 1.05rem;">复习计划<sup>24</sup></a><a href="/tags/%E5%A4%A7%E6%95%B0%E6%8D%AE/" style="font-size: 1.05rem;">大数据<sup>6</sup></a><a href="/tags/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/" style="font-size: 1.05rem;">学习方法<sup>9</sup></a><a href="/tags/%E5%AD%A6%E4%B9%A0%E7%9B%AE%E5%BD%95/" style="font-size: 1.05rem;">学习目录<sup>1</sup></a><a href="/tags/%E5%AD%A6%E4%B9%A0%E8%BF%9B%E5%BA%A6/" style="font-size: 1.05rem;">学习进度<sup>9</sup></a><a href="/tags/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/" style="font-size: 1.05rem;">操作系统<sup>13</sup></a><a href="/tags/%E6%94%BF%E6%B2%BB/" style="font-size: 1.05rem;">政治<sup>1</sup></a><a href="/tags/%E6%95%B0%E5%AD%A6%E4%B8%80/" style="font-size: 1.05rem;">数学一<sup>58</sup></a><a href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" style="font-size: 1.05rem;">数据结构<sup>12</sup></a><a href="/tags/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/" style="font-size: 1.05rem;">机器学习<sup>1</sup></a><a href="/tags/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/" style="font-size: 1.05rem;">概率论与数理统计<sup>1</sup></a><a href="/tags/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/" style="font-size: 1.05rem;">线性代数<sup>21</sup></a><a href="/tags/%E8%80%83%E7%A0%94/" style="font-size: 1.05rem;">考研<sup>87</sup></a><a href="/tags/%E8%8B%B1%E8%AF%AD%E4%B8%80/" style="font-size: 1.05rem;">英语一<sup>7</sup></a><a href="/tags/%E8%8B%B1%E8%AF%AD%E5%86%99%E4%BD%9C/" style="font-size: 1.05rem;">英语写作<sup>5</sup></a><a href="/tags/%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB/" style="font-size: 1.05rem;">英语阅读<sup>2</sup></a><a href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/" style="font-size: 1.05rem;">计算机组成原理<sup>12</sup></a><a href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/" style="font-size: 1.05rem;">计算机网络<sup>12</sup></a><a href="/tags/%E9%94%99%E9%A2%98%E5%A4%8D%E7%9B%98/" style="font-size: 1.05rem;">错题复盘<sup>39</sup></a><a href="/tags/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/" style="font-size: 1.05rem;">高等数学<sup>24</sup></a></div></div><hr/></div></div><div class="console-card history"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-box-archiv"></i><span>文章</span></div><div class="card-archives"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-archive"></i><span>归档</span><a class="card-more-btn" href="/archives/" title="查看更多">
+    <i class="anzhiyufont anzhiyu-icon-angle-right"></i></a></div><ul class="card-archive-list"><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/11/"><span class="card-archive-list-date">十一月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">56</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/10/"><span class="card-archive-list-date">十月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">31</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/02/"><span class="card-archive-list-date">二月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">8</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/01/"><span class="card-archive-list-date">一月 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">1</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2025/12/"><span class="card-archive-list-date">十二月 2025</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">3</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2025/11/"><span class="card-archive-list-date">十一月 2025</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">2</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2025/10/"><span class="card-archive-list-date">十月 2025</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">1</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2025/09/"><span class="card-archive-list-date">九月 2025</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">1</span><span>篇</span></div></a></li></ul></div><hr/></div></div></div><div class="button-group"><div class="console-btn-item"><a class="darkmode_switchbutton" title="显示模式切换" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-moon"></i></a></div><div class="console-btn-item" id="consoleHideAside" onclick="anzhiyu.hideAsideBtn()" title="边栏显示控制"><a class="asideSwitch"><i class="anzhiyufont anzhiyu-icon-arrows-left-right"></i></a></div><div class="console-btn-item" id="consoleMusic" onclick="anzhiyu.musicToggle()" title="音乐开关"><a class="music-switch"><i class="anzhiyufont anzhiyu-icon-music"></i></a></div><div class="console-btn-item" id="consoleKeyboard" onclick="anzhiyu.keyboardToggle()" title="快捷键开关"><a class="keyboard-switch"><i class="anzhiyufont anzhiyu-icon-keyboard"></i></a></div></div><div class="console-mask" onclick="anzhiyu.hideConsole()" href="javascript:void(0);"></div></div><div class="nav-button" id="nav-totop"><a class="totopbtn" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i><span id="percent" onclick="anzhiyu.scrollToDest(0,500)">0</span></a></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);" title="切换"><i class="anzhiyufont anzhiyu-icon-bars"></i></a></div></div></div></nav><div id="post-info"><div id="post-firstinfo"><div class="meta-firstline"><a class="post-meta-original">原创</a><span class="post-meta-categories"><span class="post-meta-separator"></span><i class="anzhiyufont anzhiyu-icon-inbox post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E5%AD%A6%E4%B9%A0%E6%97%A5%E5%BF%97/" itemprop="url">学习日志</a><i class="anzhiyufont anzhiyu-icon-angle-right post-meta-separator"></i><i class="anzhiyufont anzhiyu-icon-inbox post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E5%AD%A6%E4%B9%A0%E6%97%A5%E5%BF%97/408/" itemprop="url">408</a></span><span class="article-meta tags"><a class="article-meta__tags" href="/tags/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>操作系统</span></a><a class="article-meta__tags" href="/tags/%E8%80%83%E7%A0%94/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>考研</span></a><a class="article-meta__tags" href="/tags/408/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>408</span></a><a class="article-meta__tags" href="/tags/%E9%94%99%E9%A2%98%E5%A4%8D%E7%9B%98/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>错题复盘</span></a><a class="article-meta__tags" href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>数据结构</span></a><a class="article-meta__tags" href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>计算机组成原理</span></a><a class="article-meta__tags" href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>计算机网络</span></a></span></div></div><h1 class="post-title" itemprop="name headline">2026-10-14：408 出题、题面修订与练习台适配复盘</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="anzhiyufont anzhiyu-icon-calendar-days post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" itemprop="dateCreated datePublished" datetime="2026-10-14T04:00:00.000Z" title="发表于 2026-10-14 12:00:00">2026-10-14</time><span class="post-meta-separator"></span><i class="anzhiyufont anzhiyu-icon-history post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" itemprop="dateCreated datePublished" datetime="2026-11-27T13:00:00.000Z" title="更新于 2026-11-27 21:00:00">2026-11-27</time></span></div><div class="meta-secondline"><span class="post-meta-separator"></span><span class="post-meta-wordcount"><i class="anzhiyufont anzhiyu-icon-file-word post-meta-icon" title="文章字数"></i><span class="post-meta-label" title="文章字数">字数总计:</span><span class="word-count" title="文章字数">3.8k</span><span class="post-meta-separator"></span><i class="anzhiyufont anzhiyu-icon-clock post-meta-icon" title="阅读时长"></i><span class="post-meta-label" title="阅读时长">阅读时长:</span><span>11分钟</span></span><span class="post-meta-separator"></span><span class="post-meta-pv-cv" id="" data-flag-title="2026-10-14：408 出题、题面修订与练习台适配复盘"><i class="anzhiyufont anzhiyu-icon-fw-eye post-meta-icon"></i><span class="post-meta-label" title="阅读量">阅读量:</span><span id="busuanzi_value_page_pv"><i class="anzhiyufont anzhiyu-icon-spinner anzhiyu-spin"></i></span></span><span class="post-meta-separator">       </span><span class="post-meta-position" title="作者IP属地为上海"><i class="anzhiyufont anzhiyu-icon-location-dot"></i>上海</span></div></div></div><section class="main-hero-waves-area waves-area"><svg class="waves-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M -160 44 c 30 0 58 -18 88 -18 s 58 18 88 18 s 58 -18 88 -18 s 58 18 88 18 v 44 h -352 Z"></path></defs><g class="parallax"><use href="#gentle-wave" x="48" y="0"></use><use href="#gentle-wave" x="48" y="3"></use><use href="#gentle-wave" x="48" y="5"></use><use href="#gentle-wave" x="48" y="7"></use></g></svg></section><div id="post-top-cover"><img class="nolazyload" id="post-top-bg" src=""></div></header><main id="blog-container"><div class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container" itemscope itemtype="https://emptydust.github.io/2026/10/14/study-2026-10-14-dc7a31e1/"><header><a class="post-meta-categories" href="/categories/%E5%AD%A6%E4%B9%A0%E6%97%A5%E5%BF%97/" itemprop="url">学习日志</a><a class="post-meta-categories" href="/categories/%E5%AD%A6%E4%B9%A0%E6%97%A5%E5%BF%97/408/" itemprop="url">408</a><a href="/tags/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/" tabindex="-1" itemprop="url">操作系统</a><a href="/tags/%E8%80%83%E7%A0%94/" tabindex="-1" itemprop="url">考研</a><a href="/tags/408/" tabindex="-1" itemprop="url">408</a><a href="/tags/%E9%94%99%E9%A2%98%E5%A4%8D%E7%9B%98/" tabindex="-1" itemprop="url">错题复盘</a><a href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" tabindex="-1" itemprop="url">数据结构</a><a href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/" tabindex="-1" itemprop="url">计算机组成原理</a><a href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/" tabindex="-1" itemprop="url">计算机网络</a><h1 id="CrawlerTitle" itemprop="name headline">2026-10-14：408 出题、题面修订与练习台适配复盘</h1><span itemprop="author" itemscope itemtype="http://schema.org/Person">风铃夜行</span><time itemprop="dateCreated datePublished" datetime="2026-10-14T04:00:00.000Z" title="发表于 2026-10-14 12:00:00">2026-10-14</time><time itemprop="dateCreated datePublished" datetime="2026-11-27T13:00:00.000Z" title="更新于 2026-11-27 21:00:00">2026-11-27</time></header><p>按原记录整理学习进度、练习反馈与后续安排。文中的日期和掌握状态以当时记录为准；训练估分仅作复盘参考。</p>
+<span id="more"></span>
+
+<blockquote>
+<p>原题图片、答卷和本地归档附件未随本文发布。</p>
+</blockquote>
+<p><a href="/2026/11/27/study-log-index/">学习日志总目录</a></p>
+<p>记录对象：<code>408-topic-20261014-</code>，20 道单选与 4 道综合，100 分原创专题训练。它不是正式 150 分模拟卷；“偏难”为命题者定性判断，无考生样本校准，评分为训练估分。用户已反馈本轮全部内容已学习并理解，后续按<a href="/2026/11/27/study-2026-11-27-7c3d3d94/">学习计划</a>做间隔复测和新覆盖。</p>
+<p>本次补记核对了现存题库、生成/校核脚本、设计说明、网页代码、分阶段验收 JSON 和原尺寸截图。网站验收早已保存在项目 本地资料 中，但上一版学习日志/计划没有整理入口和执行经验，这是记录的缺项。文档整理阶段没有重新运行全站浏览器验收、改动网站代码或重交真实答卷；下面的“已验证”指各报告记录的检查阶段，另补记本会话此前完成的网络综合题专项检查。</p>
+<h2 id="出题本身的心得"><a href="#出题本身的心得" class="headerlink" title="出题本身的心得"></a>出题本身的心得</h2><table>
+<thead>
+<tr>
+<th>本轮观察</th>
+<th>下一次怎么做</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>广覆盖需要具体到推理动作；本轮结合辨析、状态追踪、算法与计算，比少数模板换数字更能暴露局部缺口</td>
+<td>内部蓝图写子能力、动作、近期重复情况；多数练习拓展或迁移，少量间隔复测，不把所有题继续集中于本轮三道综合题</td>
+</tr>
+<tr>
+<td>AOE 同时含非关键活动、并列关键路径及压缩后另一瓶颈，算法小问还需要一般边界</td>
+<td>不只校核给定图的数值；内部测试最长路更新时计数重置/相等累加和单事件。图、边表或样例不能直接透露关键路径</td>
+</tr>
+<tr>
+<td>流水题答案强烈依赖旁路位置、WB/ID 时序、写存完成时刻和停顿规则</td>
+<td>明示实例模型；独立重画时序，既核对总周期也核对各段。不能把常见处理器习惯偷偷当成这台机器的条件</td>
+</tr>
+<tr>
+<td>稀疏文件题混合容量、物理占用、读取、截断和再写，状态接续与单位容易成为阅读负担</td>
+<td>把参数、初态、规则和设问分开，明确分问引用状态；出题者先按数据块/各层索引分别列账，避免逻辑长度与实际占用混算</td>
+</tr>
+<tr>
+<td>20 题数据+FIN 与 44 题纯 FIN 验证的是不同情境；用户两者表现也不同</td>
+<td>诊断具体情境；重复考同一规则时注意后题显式说明可能提示前题，整卷定稿前检查题间信息泄露</td>
+</tr>
+<tr>
+<td>综合题发生前问错误后，后面的公式和方法仍可能正确；有些设问只求结果</td>
+<td>蓝图提前定义跟随分与等价解；不重复扣同一错误，不因未另写题面未要求的中间量降分</td>
+</tr>
+</tbody></table>
+<p>取材参考往年真题的材料、动作和条件详略，并不意味着原创题获得官方难度或官方细则背书。设计说明使用的 Foeny1017 重排材料、公开大纲承载页面和协议原文各有用途；2027 年出版信息也不能替代目标年份大纲全文核验。协议原文支持技术规则，不能证明本次训练每一步的官方分值。</p>
+<h2 id="实际题面与显示修改"><a href="#实际题面与显示修改" class="headerlink" title="实际题面与显示修改"></a>实际题面与显示修改</h2><p>以下修改据显示修订报告（暂未公开）及总验收报告（暂未公开）记录；报告描述了变更内容，没有完整保存每一阶段的旧题面，故不虚构逐字的前后对照。</p>
+<table>
+<thead>
+<tr>
+<th>修改对象</th>
+<th>记录中的修改</th>
+<th>得到的经验与核验</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>43 题</td>
+<td>两张表组织文件系统参数/初始状态；合并分配规则，去掉纯数值代码框；四个分问分段；明确（3）从初态开始、（4）接续截断</td>
+<td>排版与状态说明应一起整理；记录仅改题干，生成器与题库一致，分配/接续关系重查，选项评分及其他题保留；1440/390px 检查、无 KaTeX 错误及页面溢出</td>
+</tr>
+<tr>
+<td>10 题</td>
+<td>代码框中的 Unicode 上标改为 LaTeX</td>
+<td>公式用数学排版，不能用代码框替代；记录检查 MathML 的底数 2、指数 24 和无渲染错误</td>
+</tr>
+<tr>
+<td>分问标题</td>
+<td>加粗分问标题后补空白，避免 Markdown 标记原样显示</td>
+<td>校核源文本之外，还要看最终页面，尤其是 Markdown 与数学混排处</td>
+</tr>
+<tr>
+<td>作答区</td>
+<td>20 道单选隐藏文字/图片等综合作答入口，4 道综合保留适用入口</td>
+<td>界面按题型组织，不让无用入口分散作答注意；后续图片/布局改版再移除语音和提示</td>
+</tr>
+</tbody></table>
+<h2 id="网络综合题专项核查的补记"><a href="#网络综合题专项核查的补记" class="headerlink" title="网络综合题专项核查的补记"></a>网络综合题专项核查的补记</h2><p>题目定位：<code>408-topic-20261014-44</code>。用户提出显示与正确性检查后，本会话已在隔离环境检查桌面 1440×1000、模拟窄屏 390×844，补查 320×844 的结构与页面尺寸；两张表、接口拓扑和四个分问完整，未见页面横向溢出或控制台错误。专项截图在会话内目视查看，未另存文件，不能将旧 <code>mobile-network.png</code> 当作这次证据。</p>
+<p>已按最终题面独立复算子网／转发、MTU 与首部、TCP 序号及窗口快照，并核对 15 分蓝图。2026-10-14 对照 <a target="_blank" rel="noopener" href="https://www.rfc-editor.org/rfc/rfc1812.html">RFC 1812</a>、<a target="_blank" rel="noopener" href="https://www.rfc-editor.org/rfc/rfc826.html">RFC 826</a>、<a target="_blank" rel="noopener" href="https://www.rfc-editor.org/rfc/rfc9293.html">RFC 9293</a> 和 <a target="_blank" rel="noopener" href="https://www.rfc-editor.org/rfc/rfc5681.html">RFC 5681</a> 核验相关模型，未发现会改变答案的错误。记录见无答案的专项报告（暂未公开）。题库与批改冻结快照逐字节一致，未因本次核查修改题面、评分或用户答卷。</p>
+<p>表达边界应延续：第（4）问按独立状态快照理解，不强行接续第（3）问的时延模型；“若返回 ICMP”是条件设问，不扩展为任何测试报文均必然收到差错。后续可将快照优先关系写得更直接；复杂拓扑用明确节点连线。RFC 支持协议规则，不支持官方评分或难度背书。此次补记不表示当前服务器正在运行，也不表示重新验收了所有网站功能。</p>
+<p>本轮批改时题库快照与当前题库一致，见归档清单（暂未公开）。它能固定本次阅卷依据，不能证明题库从创建以来没有任何修订。以后影响答案的改动保存独立版本和变更说明；纯显示修订也记录修改范围及作答保留情况。</p>
+<h2 id="网站和适配的记录在哪里"><a href="#网站和适配的记录在哪里" class="headerlink" title="网站和适配的记录在哪里"></a>网站和适配的记录在哪里</h2><table>
+<thead>
+<tr>
+<th>记录</th>
+<th>已记录的检查范围</th>
+<th>使用时的边界</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>题库与页面总验收（暂未公开）</td>
+<td>24 题/100 分、ID 与题号、答案/评分校核；1440×1000 桌面及 390×844 模拟手机；全部题 DOM 材料检查、代表性材料视觉检查；快速作答保存、恢复、隔离试交卷；交卷前 API 不含答案/评分蓝图</td>
+<td>并非逐题都有完整视觉截图；不声称已验收打印/PDF，不能凭报告中的“运行中”证明服务此刻仍运行</td>
+</tr>
+<tr>
+<td>显示与 43 题修订（暂未公开）</td>
+<td>题型入口、10 题公式、43 题两表和状态引用；390/500px 窄屏检查；更新缓存题干时保留草稿与计时</td>
+<td>属于分阶段修改，不是一次检查覆盖所有后续界面状态</td>
+</tr>
+<tr>
+<td>答卷恢复（暂未公开）</td>
+<td>5 项单元回归；切卷前保存、返回/刷新恢复、历史选择、新练习确认、失败保留重试、上传归属、500px 布局</td>
+<td>测试答卷隔离，真实历史答卷没有删除或合并</td>
+</tr>
+<tr>
+<td>图片作答与布局（暂未公开）</td>
+<td>15 项单元检查；拖拽/粘贴/选择多图、原图字节与题号、失败重试、上传与交卷顺序；去掉语音/提示、侧栏顺序、收起计时仍运行；1440/390px 视觉、320px 无页面溢出</td>
+<td>图片事件由浏览器 File/DataTransfer/ClipboardEvent 执行；不是完整的实体设备剪贴板兼容性矩阵；没有网站 OCR 或自动 AI 阅卷</td>
+</tr>
+<tr>
+<td>星标与计时（暂未公开）</td>
+<td>11 项单元回归；星标过滤/持久化且不计为作答；每答卷计时、刷新恢复、换卷暂停、重置确认、交卷暂停；320/390/500px 页面检查</td>
+<td>星标是用户记号，不是掌握状态；计时是本地功能，不等于经过校准的考试耗时证据</td>
+</tr>
+</tbody></table>
+<p>说明和实现入口：项目 README（暂未公开）、前端（暂未公开）、样式（暂未公开）、服务端（暂未公开）。上述自动测试数属于不同阶段，不能简单相加称为最终版本互不重叠的测试总数。</p>
+<p>已再次打开的历史原尺寸截图：手机代码题（暂未公开）、手机网络题（暂未公开）。桌面证据还有代码题（暂未公开）、数学题（暂未公开）。这些是早期页面验收截图，其中仍出现后来移除的语音入口；图片/布局改版以其后报告为依据，不能把旧图当最新界面的截图。</p>
+<p>截图可见窄屏表格拆分、文字换行和代码容器。代码长行在容器内需横向阅读，因此“页面不横向溢出”不能代替“所有指令与注释均可读”的检查。后续验收要操作局部滚动、核对末列/长行，必要时缩短注释或调整材料布局，不能仅把溢出隐藏。</p>
+<h2 id="作答链路的事实与改进"><a href="#作答链路的事实与改进" class="headerlink" title="作答链路的事实与改进"></a>作答链路的事实与改进</h2><p>本次真实 本地资料 的 <code>uploads=[]</code>；综合题四张原图来自聊天附件，按题号/内容人工关联后完成批改并原样归档，41～44 均计已作答。这个事实与“网站上传功能在隔离测试中通过”可以同时成立：没有上传记录不足以证明用户当时在网站上传过，也不足以判定网站上传损坏。</p>
+<p>后续在交付与批改之间明确：</p>
+<ol>
+<li>网站中保存原图及 <code>uploads[].question_id</code>，切题或并发保存不改变图片归属；交卷确认实际上传已结束。</li>
+<li>下载 JSON 不把原图嵌入文件。换设备批改携带整个答卷目录，或附上原图路径与题号关联；题库版本与评分蓝图也保留。</li>
+<li>原图在聊天中补交时单独归档，记录人工关联与来源；批改既看文字，也逐张打开原图，不凭缩略图或空 JSON 判未答。</li>
+<li>发生缺项时核对原记录和图像，区分遗漏、识别不确定、题意争议和真实知识错误；不把网站/归档问题转嫁成学习弱项。</li>
+</ol>
+<h2 id="已补齐与后续执行"><a href="#已补齐与后续执行" class="headerlink" title="已补齐与后续执行"></a>已补齐与后续执行</h2><ul>
+<li>已将上述记录入口、出题蓝图、条件/材料选择、独立校核、网页验收、版本冻结和批改归档写进<a href="/2026/11/27/study-2026-11-27-7c3d3d94/">学习计划</a>，并同步<a href="/2026/11/27/study-2026-11-27-9c7c8614/">出题约定</a>。</li>
+<li>已修正设计说明（暂未公开）中校核脚本的旧名称和“仅聊天交付”的过时范围，保留初始阶段与后续网站交付的区分。</li>
+<li>下一轮初稿先整理材料与状态引用，定稿前检查题间提示，交付前在隔离环境核对真实页面和保存链路；每次报告写清版本、视口、检查方式及限制。</li>
+<li>未重新验收实体手机/系统剪贴板、放大阅读或打印/PDF；后续确有这些交付要求时按实际材料补验收，不能自动标为通过。</li>
+</ul>
+<p>本轮学习表现、原始估分及理解反馈另见<a href="/2026/10/14/study-2026-10-14-15e29c3d/">批改日志</a>。出题/网站经验进入工作流程，用户能力状态仍由后续独立作答更新。</p>
+<h2 id="学习计划为何需要长期化，以及怎样修正"><a href="#学习计划为何需要长期化，以及怎样修正" class="headerlink" title="学习计划为何需要长期化，以及怎样修正"></a>学习计划为何需要长期化，以及怎样修正</h2><p>用户进一步要求以后新窗口只通过学习计划即可出题和接续。旧计划的问题不只是链接少：能力表用裸题号定位证据，含“今日／昨日／本轮”的隐含语境；固定月日任务很快过期；若只链接出题约定和网站报告，接续者仍须重读多份材料才知道实际规则；高响应比调度等证据没有进入能力表，早期未验证能力仅藏在段落中。</p>
+<p>此次修订将<a href="/2026/11/27/study-2026-11-27-7c3d3d94/">学习计划</a>作为单一入口，正文已完整写入：</p>
+<ul>
+<li>当前阶段、已理解与独立验证的区别、无待续题的状态，以及下一步能力任务队列。</li>
+<li>材料全名／日期／路径和代号映射；能力 ID 长期稳定，题号只在所属材料下作为证据定位。</li>
+<li>原 37 项 ID 和状态保留，追加 12 项既有证据与独立缺口，共 49 项；新增并非新做题，数量不是覆盖率。</li>
+<li>完整命题蓝图、实例条件、独立复算、题间提示审查，网站启动／适配／保存／图片／验收，以及批改冻结和归档步骤。</li>
+<li>相对复测节奏、待续题／答卷的登记格式、每次更新必须补进正文的信息；旧约定文件不再要求先读全部近期日志。</li>
+</ul>
+<p>网站经验不能只写“上传通过、保存正常”。计划已明确原图保存于 session 目录、JSON 下载不含原图、失败图片只在页面内存等待重试，以及网站不会自动冻结新建答卷时的完整题库。未来 AI 批改需要题目版本、原图与题号关联，不能仅有一个答案 JSON。</p>
+<p>本次主要心得是：**题面组织影响读题成本，不能把乱当难；内容正确、网页可读、数据保存和阅卷证据完整是分别需要检查的事情。**长期计划也须记录可执行规则，而不是某一次卷子的流水账。历史日志继续保留详细原题与估分，计划只保存能决定下次行动的能力证据和流程；理解反馈不抹去历史，历史错误也不能压住后来的独立正确。</p>
+<p>已完成文档自查：原 37 项 ID／主状态均保留，49 项 ID 无重复；20 道选择题全部有能力证据定位；题目 ID／分问对应现存题库，三个相关文档的本地链接有效。按“继续短练、再出专题卷、网站启动与交付、图片答卷批改、题面修订、复测后更新”六个场景检查计划正文，均有当前状态、执行规则、必要路径和下一动作。只读计划足以确定流程；执行时仍须读取实际题源、题面与答卷，不能用计划替代原始证据。</p>
+</article><div class="post-copyright"><div class="copyright-cc-box"><i class="anzhiyufont anzhiyu-icon-copyright"></i></div><div class="post-copyright__author_box"><a class="post-copyright__author_img" href="/" title="头像"><img class="post-copyright__author_img_back" src="https://bu.dusays.com/2025/03/20/67dbbc5c11145.png" title="头像" alt="头像"><img class="post-copyright__author_img_front" src="https://bu.dusays.com/2025/03/20/67dbbc5c11145.png" title="头像" alt="头像"></a><div class="post-copyright__author_name">风铃夜行</div><div class="post-copyright__author_desc">念念不忘，必有回响</div></div><div class="post-copyright__post__info"><a class="post-copyright__original" title="该文章为原创文章，注意版权协议" href="https://emptydust.github.io/2026/10/14/study-2026-10-14-dc7a31e1/">原创</a><a class="post-copyright-title"><span onclick="rm.copyPageUrl('https://emptydust.github.io/2026/10/14/study-2026-10-14-dc7a31e1/')">2026-10-14：408 出题、题面修订与练习台适配复盘</span></a></div><div class="post-tools" id="post-tools"><div class="post-tools-left"><div class="rewardLeftButton"></div><div class="shareRight"><div class="share-link mobile"><div class="share-qrcode"><div class="share-button" title="使用手机访问这篇文章"><i class="anzhiyufont anzhiyu-icon-qrcode"></i></div><div class="share-main"><div class="share-main-all"><div id="qrcode" title="https://emptydust.github.io/2026/10/14/study-2026-10-14-dc7a31e1/"></div><div class="reward-dec">使用手机访问这篇文章</div></div></div></div></div><div class="share-link weibo"><a class="share-button" target="_blank" href="https://service.weibo.com/share/share.php?title=2026-10-14：408 出题、题面修订与练习台适配复盘&amp;url=https://emptydust.github.io/2026/10/14/study-2026-10-14-dc7a31e1/&amp;pic=" rel="external nofollow noreferrer noopener"><i class="anzhiyufont anzhiyu-icon-weibo"></i></a></div><script>function copyCurrentPageUrl() {
+  var currentPageUrl = window.location.href;
+  var input = document.createElement("input");
+  input.setAttribute("value", currentPageUrl);
+  document.body.appendChild(input);
+  input.select();
+  input.setSelectionRange(0, 99999);
+  document.execCommand("copy");
+  document.body.removeChild(input);
+}</script><div class="share-link copyurl"><div class="share-button" id="post-share-url" title="复制链接" onclick="copyCurrentPageUrl()"><i class="anzhiyufont anzhiyu-icon-link"></i></div></div></div></div></div><div class="post-copyright__notice"><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://emptydust.github.io" target="_blank">Fengling's Blog</a>！</span></div></div><div class="post-tools-right"><div class="tag_share"><div class="post-meta__box"><div class="post-meta__box__tag-list"><a class="post-meta__box__tags" href="/tags/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>操作系统<span class="tagsPageCount">13</span></a><a class="post-meta__box__tags" href="/tags/%E8%80%83%E7%A0%94/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>考研<span class="tagsPageCount">87</span></a><a class="post-meta__box__tags" href="/tags/408/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>408<span class="tagsPageCount">12</span></a><a class="post-meta__box__tags" href="/tags/%E9%94%99%E9%A2%98%E5%A4%8D%E7%9B%98/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>错题复盘<span class="tagsPageCount">39</span></a><a class="post-meta__box__tags" href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>数据结构<span class="tagsPageCount">12</span></a><a class="post-meta__box__tags" href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>计算机组成原理<span class="tagsPageCount">12</span></a><a class="post-meta__box__tags" href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>计算机网络<span class="tagsPageCount">12</span></a></div></div></div><div class="post_share"><div class="social-share" data-image="https://bu.dusays.com/2025/03/20/67dbbc5c11145.png" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.cbd.int/butterfly-extsrc@1.1.3/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"/><script src="https://cdn.cbd.int/butterfly-extsrc@1.1.3/sharejs/dist/js/social-share.min.js" defer="defer"></script></div></div><nav class="pagination-post" id="pagination"><div class="prev-post pull-left"><a href="/2026/10/14/study-2026-10-14-dc848ebf/"><img class="prev-cover" src="/" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="pagination-info"><div class="label">上一篇</div><div class="prev_info">2026-10-14 英语作文新句式与两句组合</div></div></a></div><div class="next-post pull-right"><a href="/2026/10/14/study-2026-10-14-d80348b1/"><img class="next-cover" src="/" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="pagination-info"><div class="label">下一篇</div><div class="next_info">2026-10-14 英语一：功能句拓展、图画图表与邀请信</div></div></a></div></nav><div class="relatedPosts"><div class="headline"><i class="anzhiyufont anzhiyu-icon-thumbs-up fa-fw" style="font-size: 1.5rem; margin-right: 4px"></i><span>喜欢这篇文章的人也看了</span></div><div class="relatedPosts-list"><div><a href="/2026/10/12/study-2026-10-12-627b6e49/" title="2026-10-12｜408 2019 年真题复评与错题日志"><img class="cover" src="/" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-history fa-fw"></i> 2026-11-27</div><div class="title">2026-10-12｜408 2019 年真题复评与错题日志</div></div></a></div><div><a href="/2026/10/13/study-2026-10-13-7b3700eb/" title="2026-10-13｜408 四科偏难练习与命题复盘"><img class="cover" src="/" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-history fa-fw"></i> 2026-11-27</div><div class="title">2026-10-13｜408 四科偏难练习与命题复盘</div></div></a></div><div><a href="/2026/10/14/study-2026-10-14-15e29c3d/" title="2026-10-14｜408 专题训练批改与复盘"><img class="cover" src="/" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-history fa-fw"></i> 2026-11-27</div><div class="title">2026-10-14｜408 专题训练批改与复盘</div></div></a></div><div><a href="/2026/10/15/study-2026-10-15-41b3728c/" title="2026-10-15｜408重出广覆盖版批改与复盘"><img class="cover" src="/" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-history fa-fw"></i> 2026-11-27</div><div class="title">2026-10-15｜408重出广覆盖版批改与复盘</div></div></a></div><div><a href="/2026/10/16/study-2026-10-16-10f703ad/" title="2026-10-16｜2024 年 408 真题批改与复盘"><img class="cover" src="/" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-history fa-fw"></i> 2026-11-27</div><div class="title">2026-10-16｜2024 年 408 真题批改与复盘</div></div></a></div><div><a href="/2026/10/22/study-2026-10-22-38e7b4bb/" title="2026-10-22｜2020 年 408 真题批改与复盘"><img class="cover" src="/" alt="cover"><div class="content is-center"><div class="date"><i class="anzhiyufont anzhiyu-icon-history fa-fw"></i> 2026-11-27</div><div class="title">2026-10-22｜2020 年 408 真题批改与复盘</div></div></a></div></div></div><hr/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="anzhiyufont anzhiyu-icon-comments"></i><span> 评论</span></div><div class="comment-randomInfo"><a onclick="anzhiyu.addRandomCommentInfo()" href="javascript:void(0)">匿名评论</a><a href="/privacy" style="margin-left: 4px">隐私政策</a></div></div><div class="comment-wrap"><div><div id="giscus-wrap"></div></div></div></div><div class="comment-barrage"></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="card-content"><div class="author-info__sayhi" id="author-info__sayhi" onclick="anzhiyu.changeSayHelloText()"></div><div class="author-info-avatar"><img class="avatar-img" src="https://bu.dusays.com/2025/03/20/67dbbc5c11145.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/><div class="author-status"><img class="g-status" src="https://bu.dusays.com/2023/08/24/64e6ce9c507bb.png" alt="status"/></div></div><div class="author-info__description">魔法改变世界</div><div class="author-info__bottom-group"><a class="author-info__bottom-group-left" href="/"><h1 class="author-info__name">风铃夜行</h1><div class="author-info__desc">念念不忘，必有回响</div></a><div class="card-info-social-icons is-center"><a class="social-icon faa-parent animated-hover" href="https://github.com/EmptyDust" target="_blank" title="Github"></a></div></div></div></div><div class="card-widget anzhiyu-right-widget" id="card-wechat" onclick="null"><div id="flip-wrapper"><div id="flip-content"><div class="face" style="background: url(https://bu.dusays.com/2023/01/13/63c02edf44033.png) center center / 100% no-repeat"></div><div class="back face" style="background: url(https://bu.dusays.com/2023/05/13/645fa415e8694.png) center center / 100% no-repeat"></div></div></div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-bars"></i><span>文章目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%87%BA%E9%A2%98%E6%9C%AC%E8%BA%AB%E7%9A%84%E5%BF%83%E5%BE%97"><span class="toc-text">出题本身的心得</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%9E%E9%99%85%E9%A2%98%E9%9D%A2%E4%B8%8E%E6%98%BE%E7%A4%BA%E4%BF%AE%E6%94%B9"><span class="toc-text">实际题面与显示修改</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%BD%91%E7%BB%9C%E7%BB%BC%E5%90%88%E9%A2%98%E4%B8%93%E9%A1%B9%E6%A0%B8%E6%9F%A5%E7%9A%84%E8%A1%A5%E8%AE%B0"><span class="toc-text">网络综合题专项核查的补记</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%BD%91%E7%AB%99%E5%92%8C%E9%80%82%E9%85%8D%E7%9A%84%E8%AE%B0%E5%BD%95%E5%9C%A8%E5%93%AA%E9%87%8C"><span class="toc-text">网站和适配的记录在哪里</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BD%9C%E7%AD%94%E9%93%BE%E8%B7%AF%E7%9A%84%E4%BA%8B%E5%AE%9E%E4%B8%8E%E6%94%B9%E8%BF%9B"><span class="toc-text">作答链路的事实与改进</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B7%B2%E8%A1%A5%E9%BD%90%E4%B8%8E%E5%90%8E%E7%BB%AD%E6%89%A7%E8%A1%8C"><span class="toc-text">已补齐与后续执行</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92%E4%B8%BA%E4%BD%95%E9%9C%80%E8%A6%81%E9%95%BF%E6%9C%9F%E5%8C%96%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%80%8E%E6%A0%B7%E4%BF%AE%E6%AD%A3"><span class="toc-text">学习计划为何需要长期化，以及怎样修正</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-history"></i><span>最近发布</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/27/study-log-index/" title="学习日志总目录（2026年10—11月）">学习日志总目录（2026年10—11月）</a><time datetime="2026-11-27T13:00:00.000Z" title="发表于 2026-11-27 21:00:00">2026-11-27</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/27/study-2026-11-27-20329170/" title="英语一：客观题覆盖与学习计划">英语一：客观题覆盖与学习计划</a><time datetime="2026-11-27T04:00:00.000Z" title="发表于 2026-11-27 12:00:00">2026-11-27</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/27/study-2026-11-27-231f7aed/" title="第一章 函数极限与连续：张宇强化题 19—38">第一章 函数极限与连续：张宇强化题 19—38</a><time datetime="2026-11-27T04:00:00.000Z" title="发表于 2026-11-27 12:00:00">2026-11-27</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/27/study-2026-11-27-746a8d83/" title="数学一能力状态表">数学一能力状态表</a><time datetime="2026-11-27T04:00:00.000Z" title="发表于 2026-11-27 12:00:00">2026-11-27</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/27/study-2026-11-27-1cb515cd/" title="数学一长期学习计划：张宇章节检验与陈肖宇专题学习">数学一长期学习计划：张宇章节检验与陈肖宇专题学习</a><time datetime="2026-11-27T04:00:00.000Z" title="发表于 2026-11-27 12:00:00">2026-11-27</time></div></div></div></div></div></div></div></main><footer id="footer"><div id="footer-wrap"><div id="anzhiyu-footer"><div class="footer-group"><div class="footer-title">服务</div><div class="footer-links"><a class="footer-item" title="51la统计" target="_blank" rel="noopener" href="https://v6.51.la/">51la统计</a><a class="footer-item" title="十年之约" target="_blank" rel="noopener" href="https://www.foreverblog.cn/">十年之约</a><a class="footer-item" title="开往" target="_blank" rel="noopener" href="https://github.com/travellings-link/travellings">开往</a></div></div><div class="footer-group"><div class="footer-title">主题</div><div class="footer-links"><a class="footer-item" title="文档" target="_blank" rel="noopener" href="https://docs.anheyu.com/">文档</a><a class="footer-item" title="源码" target="_blank" rel="noopener" href="https://github.com/anzhiyu-c/hexo-theme-anzhiyu">源码</a><a class="footer-item" title="更新日志" target="_blank" rel="noopener" href="https://github.com/anzhiyu-c/hexo-theme-anzhiyu/releases">更新日志</a></div></div><div class="footer-group"><div class="footer-title">导航</div><div class="footer-links"><a class="footer-item" title="即刻短文" href="/essay/">即刻短文</a><a class="footer-item" title="友链文章" href="/fcircle/">友链文章</a><a class="footer-item" title="留言板" href="/comments/">留言板</a></div></div><div class="footer-group"><div class="footer-title">协议</div><div class="footer-links"><a class="footer-item" title="隐私协议" href="/privacy/">隐私协议</a><a class="footer-item" title="Cookies" href="/cookies/">Cookies</a><a class="footer-item" title="版权协议" href="/copyright/">版权协议</a></div></div><div class="footer-group"><div class="footer-title-group"><div class="footer-title">友链</div><a class="random-friends-btn" id="footer-random-friends-btn" href="javascript:addFriendLinksInFooter();" title="换一批友情链接"><i class="anzhiyufont anzhiyu-icon-arrow-rotate-right"></i></a></div><div class="footer-links" id="friend-links-in-footer"></div></div></div></div><div id="footer-bar"><div class="footer-bar-links"><div class="footer-bar-left"><div id="footer-bar-tips"><div class="copyright">&copy;2025 - 2026 By <a class="footer-bar-link" href="/" title="风铃夜行" target="_blank">风铃夜行</a></div></div><div id="footer-type-tips"></div><div class="js-pjax"><script>function subtitleType () {
+  fetch('https://v1.hitokoto.cn')
+    .then(response => response.json())
+    .then(data => {
+      if (true) {
+        const from = '出自 ' + data.from
+        const sub = []
+        sub.unshift(data.hitokoto, from)
+        window.typed = new Typed('#footer-type-tips', {
+          strings: sub,
+          startDelay: 300,
+          typeSpeed: 150,
+          loop: true,
+          backSpeed: 50,
+        })
+      } else {
+        document.getElementById('footer-type-tips').innerHTML = data.hitokoto
+      }
+    })
+}
+
+if (true) {
+  if (typeof Typed === 'function') {
+    subtitleType()
+  } else {
+    getScript('https://cdn.cbd.int/typed.js@2.1.0/dist/typed.umd.js').then(subtitleType)
+  }
+} else {
+  subtitleType()
+}
+</script></div></div><div class="footer-bar-right"><a class="footer-bar-link" target="_blank" rel="noopener" href="https://github.com/anzhiyu-c/hexo-theme-anzhiyu" title="主题">主题</a><a class="footer-bar-link" target="_blank" rel="noopener" href="https://7bu.top/" title="图床">图床</a><a class="footer-bar-link" target="_blank" rel="noopener" href="https://beian.miit.gov.cn/" title="沪ICP备2025118581号-1">沪ICP备2025118581号-1</a></div></div></div></footer></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="sidebar-site-data site-data is-center"><a href="/archives/" title="archive"><div class="headline">文章</div><div class="length-num">115</div></a><a href="/tags/" title="tag"><div class="headline">标签</div><div class="length-num">27</div></a><a href="/categories/" title="category"><div class="headline">分类</div><div class="length-num">8</div></a></div><span class="sidebar-menu-item-title">功能</span><div class="sidebar-menu-item"><a class="darkmode_switchbutton menu-child" href="javascript:void(0);" title="显示模式"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i><span>显示模式</span></a></div><div class="back-menu-list-groups"><div class="back-menu-list-group"><div class="back-menu-list-title">网页</div><div class="back-menu-list"><a class="back-menu-item" target="_blank" rel="noopener" href="https://www.emptydust.com/" title="博客"><img class="back-menu-item-icon" src="/img/favicon.ico" alt="博客"/><span class="back-menu-item-text">博客</span></a></div></div><div class="back-menu-list-group"><div class="back-menu-list-title">项目</div><div class="back-menu-list"><a class="back-menu-item" target="_blank" rel="noopener" href="https://image.anheyu.com/" title="安知鱼图床"><img class="back-menu-item-icon" src="https://image.anheyu.com/favicon.ico" alt="安知鱼图床"/><span class="back-menu-item-text">安知鱼图床</span></a></div></div></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 文章</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/archives/"><i class="anzhiyufont anzhiyu-icon-box-archive faa-tada" style="font-size: 0.9em;"></i><span> 隧道</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/categories/"><i class="anzhiyufont anzhiyu-icon-shapes faa-tada" style="font-size: 0.9em;"></i><span> 分类</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><i class="anzhiyufont anzhiyu-icon-tags faa-tada" style="font-size: 0.9em;"></i><span> 标签</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 友链</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/link/"><i class="anzhiyufont anzhiyu-icon-link faa-tada" style="font-size: 0.9em;"></i><span> 友人帐</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/fcircle/"><i class="anzhiyufont anzhiyu-icon-artstation faa-tada" style="font-size: 0.9em;"></i><span> 朋友圈</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/comments/"><i class="anzhiyufont anzhiyu-icon-envelope faa-tada" style="font-size: 0.9em;"></i><span> 留言板</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 我的</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/bangumis/"><i class="anzhiyufont anzhiyu-icon-bilibili faa-tada" style="font-size: 0.9em;"></i><span> 追番页</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><span> 关于</span></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/about/"><i class="anzhiyufont anzhiyu-icon-paper-plane faa-tada" style="font-size: 0.9em;"></i><span> 关于本人</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/essay/"><i class="anzhiyufont anzhiyu-icon-lightbulb faa-tada" style="font-size: 0.9em;"></i><span> 闲言碎语</span></a></li></ul></div></div><span class="sidebar-menu-item-title">标签</span><div class="card-tags"><div class="item-headline"></div><div class="card-tag-cloud"><a href="/tags/408/" style="font-size: 0.88rem;">408<sup>12</sup></a><a href="/tags/homework/" style="font-size: 0.88rem;">homework<sup>1</sup></a><a href="/tags/icpc/" style="font-size: 0.88rem;">icpc<sup>2</sup></a><a href="/tags/note/" style="font-size: 0.88rem;">note<sup>1</sup></a><a href="/tags/os/" style="font-size: 0.88rem;">os<sup>3</sup></a><a href="/tags/%E5%85%AC%E5%BC%8F%E6%95%B4%E7%90%86/" style="font-size: 0.88rem;">公式整理<sup>3</sup></a><a href="/tags/%E5%A4%8D%E4%B9%A0%E6%96%B9%E6%B3%95/" style="font-size: 0.88rem;">复习方法<sup>8</sup></a><a href="/tags/%E5%A4%8D%E4%B9%A0%E8%AE%A1%E5%88%92/" style="font-size: 0.88rem;">复习计划<sup>24</sup></a><a href="/tags/%E5%A4%A7%E6%95%B0%E6%8D%AE/" style="font-size: 0.88rem;">大数据<sup>6</sup></a><a href="/tags/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/" style="font-size: 0.88rem;">学习方法<sup>9</sup></a><a href="/tags/%E5%AD%A6%E4%B9%A0%E7%9B%AE%E5%BD%95/" style="font-size: 0.88rem;">学习目录<sup>1</sup></a><a href="/tags/%E5%AD%A6%E4%B9%A0%E8%BF%9B%E5%BA%A6/" style="font-size: 0.88rem;">学习进度<sup>9</sup></a><a href="/tags/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/" style="font-size: 0.88rem;">操作系统<sup>13</sup></a><a href="/tags/%E6%94%BF%E6%B2%BB/" style="font-size: 0.88rem;">政治<sup>1</sup></a><a href="/tags/%E6%95%B0%E5%AD%A6%E4%B8%80/" style="font-size: 0.88rem;">数学一<sup>58</sup></a><a href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" style="font-size: 0.88rem;">数据结构<sup>12</sup></a><a href="/tags/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/" style="font-size: 0.88rem;">机器学习<sup>1</sup></a><a href="/tags/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/" style="font-size: 0.88rem;">概率论与数理统计<sup>1</sup></a><a href="/tags/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/" style="font-size: 0.88rem;">线性代数<sup>21</sup></a><a href="/tags/%E8%80%83%E7%A0%94/" style="font-size: 0.88rem;">考研<sup>87</sup></a><a href="/tags/%E8%8B%B1%E8%AF%AD%E4%B8%80/" style="font-size: 0.88rem;">英语一<sup>7</sup></a><a href="/tags/%E8%8B%B1%E8%AF%AD%E5%86%99%E4%BD%9C/" style="font-size: 0.88rem;">英语写作<sup>5</sup></a><a href="/tags/%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB/" style="font-size: 0.88rem;">英语阅读<sup>2</sup></a><a href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/" style="font-size: 0.88rem;">计算机组成原理<sup>12</sup></a><a href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/" style="font-size: 0.88rem;">计算机网络<sup>12</sup></a><a href="/tags/%E9%94%99%E9%A2%98%E5%A4%8D%E7%9B%98/" style="font-size: 0.88rem;">错题复盘<sup>39</sup></a><a href="/tags/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/" style="font-size: 0.88rem;">高等数学<sup>24</sup></a></div></div><hr/></div></div><div id="keyboard-tips"><div class="keyboardTitle">博客快捷键</div><div class="keybordList"><div class="keybordItem"><div class="keyGroup"><div class="key">shift K</div></div><div class="keyContent"><div class="content">关闭快捷键功能</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift A</div></div><div class="keyContent"><div class="content">打开/关闭中控台</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift M</div></div><div class="keyContent"><div class="content">播放/暂停音乐</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift D</div></div><div class="keyContent"><div class="content">深色/浅色显示模式</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift S</div></div><div class="keyContent"><div class="content">站内搜索</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift R</div></div><div class="keyContent"><div class="content">随机访问</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift H</div></div><div class="keyContent"><div class="content">返回首页</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift F</div></div><div class="keyContent"><div class="content">友链鱼塘</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift L</div></div><div class="keyContent"><div class="content">友链页面</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift P</div></div><div class="keyContent"><div class="content">关于本站</div></div></div><div class="keybordItem"><div class="keyGroup"><div class="key">shift I</div></div><div class="keyContent"><div class="content">原版/本站右键菜单</div></div></div></div></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="anzhiyufont anzhiyu-icon-book-open"></i></button><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="anzhiyufont anzhiyu-icon-arrows-left-right"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="anzhiyufont anzhiyu-icon-gear"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="anzhiyufont anzhiyu-icon-list-ul"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="anzhiyufont anzhiyu-icon-comments"></i></a><button id="go-up" type="button" title="回到顶部"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i></button></div></div><div id="nav-music"><a id="nav-music-hoverTips" onclick="anzhiyu.musicToggle()" accesskey="m">播放音乐</a><div id="console-music-bg"></div><meting-js id="8152976493" server="netease" type="playlist" mutex="true" preload="none" theme="var(--anzhiyu-main)" data-lrctype="0" order="random" volume="0.7"></meting-js></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="anzhiyufont anzhiyu-icon-xmark"></i></button></nav><div class="is-center" id="loading-database"><i class="anzhiyufont anzhiyu-icon-spinner anzhiyu-pulse-icon"></i><span>  数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"/></div></div><hr/><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div id="rightMenu"><div class="rightMenu-group rightMenu-small"><div class="rightMenu-item" id="menu-backward"><i class="anzhiyufont anzhiyu-icon-arrow-left"></i></div><div class="rightMenu-item" id="menu-forward"><i class="anzhiyufont anzhiyu-icon-arrow-right"></i></div><div class="rightMenu-item" id="menu-refresh"><i class="anzhiyufont anzhiyu-icon-arrow-rotate-right" style="font-size: 1rem;"></i></div><div class="rightMenu-item" id="menu-top"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i></div></div><div class="rightMenu-group rightMenu-line rightMenuPlugin"><div class="rightMenu-item" id="menu-copytext"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制选中文本</span></div><div class="rightMenu-item" id="menu-pastetext"><i class="anzhiyufont anzhiyu-icon-paste"></i><span>粘贴文本</span></div><a class="rightMenu-item" id="menu-commenttext"><i class="anzhiyufont anzhiyu-icon-comment-medical"></i><span>引用到评论</span></a><div class="rightMenu-item" id="menu-newwindow"><i class="anzhiyufont anzhiyu-icon-window-restore"></i><span>新窗口打开</span></div><div class="rightMenu-item" id="menu-copylink"><i class="anzhiyufont anzhiyu-icon-link"></i><span>复制链接地址</span></div><div class="rightMenu-item" id="menu-copyimg"><i class="anzhiyufont anzhiyu-icon-images"></i><span>复制此图片</span></div><div class="rightMenu-item" id="menu-downloadimg"><i class="anzhiyufont anzhiyu-icon-download"></i><span>下载此图片</span></div><div class="rightMenu-item" id="menu-newwindowimg"><i class="anzhiyufont anzhiyu-icon-window-restore"></i><span>新窗口打开图片</span></div><div class="rightMenu-item" id="menu-search"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span>站内搜索</span></div><div class="rightMenu-item" id="menu-searchBaidu"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span>百度搜索</span></div><div class="rightMenu-item" id="menu-music-toggle"><i class="anzhiyufont anzhiyu-icon-play"></i><span>播放音乐</span></div><div class="rightMenu-item" id="menu-music-back"><i class="anzhiyufont anzhiyu-icon-backward"></i><span>切换到上一首</span></div><div class="rightMenu-item" id="menu-music-forward"><i class="anzhiyufont anzhiyu-icon-forward"></i><span>切换到下一首</span></div><div class="rightMenu-item" id="menu-music-playlist" onclick="window.open(&quot;https://music.163.com/#/playlist?id=2819019384&quot;, &quot;_blank&quot;);" style="display: none;"><i class="anzhiyufont anzhiyu-icon-radio"></i><span>查看所有歌曲</span></div><div class="rightMenu-item" id="menu-music-copyMusicName"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制歌名</span></div></div><div class="rightMenu-group rightMenu-line rightMenuOther"><a class="rightMenu-item menu-link" id="menu-randomPost"><i class="anzhiyufont anzhiyu-icon-shuffle"></i><span>随便逛逛</span></a><a class="rightMenu-item menu-link" href="/categories/"><i class="anzhiyufont anzhiyu-icon-cube"></i><span>博客分类</span></a><a class="rightMenu-item menu-link" href="/tags/"><i class="anzhiyufont anzhiyu-icon-tags"></i><span>文章标签</span></a></div><div class="rightMenu-group rightMenu-line rightMenuOther"><a class="rightMenu-item" id="menu-copy" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制地址</span></a><a class="rightMenu-item" id="menu-commentBarrage" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-message"></i><span class="menu-commentBarrage-text">关闭热评</span></a><a class="rightMenu-item" id="menu-darkmode" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i><span class="menu-darkmode-text">深色模式</span></a><a class="rightMenu-item" id="menu-translate" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-language"></i><span>轉為繁體</span></a></div></div><div id="rightmenu-mask"></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.cbd.int/@fancyapps/ui@6.1.6/dist/fancybox/fancybox.umd.js"></script><script src="https://cdn.cbd.int/instant.page@5.2.0/instantpage.js" type="module"></script><script src="https://cdn.cbd.int/node-snackbar@0.1.16/dist/snackbar.min.js"></script><canvas id="universe"></canvas><script async src="https://npm.elemecdn.com/anzhiyu-theme-static@1.0.0/dark/dark.js"></script><script>// 消除控制台打印
+var HoldLog = console.log;
+console.log = function () {};
+let now1 = new Date();
+queueMicrotask(() => {
+  const Log = function () {
+    HoldLog.apply(console, arguments);
+  }; //在恢复前输出日志
+  const grt = new Date("04/01/2025 00:00:00"); //此处修改你的建站时间或者网站上线时间
+  now1.setTime(now1.getTime() + 250);
+  const days = (now1 - grt) / 1000 / 60 / 60 / 24;
+  const dnum = Math.floor(days);
+  const ascll = [
+    `欢迎使用安知鱼!`,
+    `生活明朗, 万物可爱`,
+    `
+        
+       █████╗ ███╗   ██╗███████╗██╗  ██╗██╗██╗   ██╗██╗   ██╗
+      ██╔══██╗████╗  ██║╚══███╔╝██║  ██║██║╚██╗ ██╔╝██║   ██║
+      ███████║██╔██╗ ██║  ███╔╝ ███████║██║ ╚████╔╝ ██║   ██║
+      ██╔══██║██║╚██╗██║ ███╔╝  ██╔══██║██║  ╚██╔╝  ██║   ██║
+      ██║  ██║██║ ╚████║███████╗██║  ██║██║   ██║   ╚██████╔╝
+      ╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝╚═╝   ╚═╝    ╚═════╝
+        
+        `,
+    "已上线",
+    dnum,
+    "天",
+    "©2025 By 安知鱼 V1.7.1",
+  ];
+  const ascll2 = [`NCC2-036`, `调用前置摄像头拍照成功，识别为【小笨蛋】.`, `Photo captured: `, `🤪`];
+
+  setTimeout(
+    Log.bind(
+      console,
+      `\n%c${ascll[0]} %c ${ascll[1]} %c ${ascll[2]} %c${ascll[3]}%c ${ascll[4]}%c ${ascll[5]}\n\n%c ${ascll[6]}\n`,
+      "color:#425AEF",
+      "",
+      "color:#425AEF",
+      "color:#425AEF",
+      "",
+      "color:#425AEF",
+      ""
+    )
+  );
+  setTimeout(
+    Log.bind(
+      console,
+      `%c ${ascll2[0]} %c ${ascll2[1]} %c \n${ascll2[2]} %c\n${ascll2[3]}\n`,
+      "color:white; background-color:#4fd953",
+      "",
+      "",
+      'background:url("https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/tinggge.gif") no-repeat;font-size:450%'
+    )
+  );
+
+  setTimeout(Log.bind(console, "%c WELCOME %c 你好，小笨蛋.", "color:white; background-color:#4f90d9", ""));
+
+  setTimeout(
+    console.warn.bind(
+      console,
+      "%c ⚡ Powered by 安知鱼 %c 你正在访问 风铃夜行 的博客.",
+      "color:white; background-color:#f0ad4e",
+      ""
+    )
+  );
+
+  setTimeout(Log.bind(console, "%c W23-12 %c 你已打开控制台.", "color:white; background-color:#4f90d9", ""));
+
+  setTimeout(
+    console.warn.bind(console, "%c S013-782 %c 你现在正处于监控中.", "color:white; background-color:#d9534f", "")
+  );
+});</script><script async src="/anzhiyu/random.js"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>(()=>{
+  const getGiscusTheme = theme => {
+    return theme === 'dark' ? 'dark' : 'light'
+  }
+
+  const loadGiscus = () => {
+    const config = Object.assign({
+      src: 'https://giscus.app/client.js',
+      'data-repo': 'EmptyDust/EmptyDust.github.io',
+      'data-repo-id': 'R_kgDONjFomw',
+      'data-category-id': 'DIC_kwDONjFom84C1CKY',
+      'data-theme': getGiscusTheme(document.documentElement.getAttribute('data-theme')),
+      'data-reactions-enabled': '1',
+      crossorigin: 'anonymous',
+      async: true
+    },{"data-lang":"zh-CN","data-mapping":"pathname","data-category":"Comments","data-input-position":"top"})
+
+    const ele = document.createElement('script')
+    for (let key in config) {
+      ele.setAttribute(key, config[key])
+    }
+    document.getElementById('giscus-wrap').appendChild(ele)
+  }
+
+  const changeGiscusTheme = theme => {
+    const sendMessage = message => {
+      const iframe = document.querySelector('iframe.giscus-frame')
+      if (!iframe) return
+      iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app')
+    }
+
+    sendMessage({
+      setConfig: {
+        theme: getGiscusTheme(theme)
+      }
+    });
+  }
+
+  anzhiyu.addGlobalFn('themeChange', changeGiscusTheme, 'giscus')
+
+  if ('Giscus' === 'Giscus' || !false) {
+    if (false) anzhiyu.loadComment(document.getElementById('giscus-wrap'), loadGiscus)
+    else loadGiscus()
+  } else {
+    window.loadOtherComment = loadGiscus
+  }
+})()</script><input type="hidden" name="page-type" id="page-type" value="post"></div><script>var visitorMail = "";
+</script><script async data-pjax src="https://cdn.cbd.int/anzhiyu-theme-static@1.0.0/waterfall/waterfall.js"></script><script src="https://cdn.cbd.int/qrcodejs@1.0.0/qrcode.min.js"></script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.1.9/icon/ali_iconfont_css.css"><script id="click-show-text" src="https://cdn.cbd.int/butterfly-extsrc@1.1.3/dist/click-show-text.min.js" data-mobile="false" data-text="I,LOVE,YOU" data-fontsize="15px" data-random="false" async="async"></script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.0.0/aplayer/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://cdn.cbd.int/anzhiyu-blog-static@1.0.1/js/APlayer.min.js"></script><script src="https://cdn.cbd.int/hexo-anzhiyu-music@1.0.1/assets/js/Meting2.min.js"></script><script src="https://cdn.cbd.int/pjax@0.2.8/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+  // removeEventListener scroll 
+  anzhiyu.removeGlobalFnEvent('pjax')
+  anzhiyu.removeGlobalFnEvent('themeChange')
+
+  document.getElementById('rightside').classList.remove('rightside-show')
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', e => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="https://jsd.dusays.com/npm/penndu@17.0.0/bsz.js"></script><script charset="UTF-8" src="https://cdn.cbd.int/anzhiyu-theme-static@1.1.5/accesskey/accesskey.js"></script></div><div id="popup-window"><div class="popup-window-title">通知</div><div class="popup-window-divider"></div><div class="popup-window-content"><div class="popup-tip">你好呀</div><div class="popup-link"><i class="anzhiyufont anzhiyu-icon-arrow-circle-right"></i></div></div></div></body></html>
