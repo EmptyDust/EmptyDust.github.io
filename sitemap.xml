@@ -2,6 +2,60 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://emptydust.github.io/2024/12/28/transformer-replication/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/about/index.html</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/categories/index.html</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/cookies/index.html</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/copyright/index.html</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/essay/index.html</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://emptydust.github.io/fcircle/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -47,150 +101,6 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2024/12/28/transformer-replication/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/about/index.html</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/cookies/index.html</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/categories/index.html</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/copyright/index.html</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2026/03/20/essay017/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2026/03/25/essay018/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2026/03/27/essay019/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2026/03/19/essay020/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2026/05/01/essay021/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2026/04/01/essay022/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2024/12/28/hello-world/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2025/12/16/how-to-upload-pic-to-picbed-directly-in-vscode/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2025/03/22/first-time-k-song/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2025/05/21/os-7/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2025/05/22/os-8/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://emptydust.github.io/2025/04/23/os_0/</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -227,6 +137,15 @@
   </url>
   
   <url>
+    <loc>https://emptydust.github.io/2025/11/13/BigData3/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://emptydust.github.io/2025/12/04/BigData5/</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -237,15 +156,6 @@
   
   <url>
     <loc>https://emptydust.github.io/2025/12/11/BigData7/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2025/11/13/BigData3/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -488,6 +398,15 @@
   </url>
   
   <url>
+    <loc>https://emptydust.github.io/2026/03/10/essay012/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://emptydust.github.io/2026/03/11/essay013/</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -506,15 +425,6 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/03/10/essay012/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://emptydust.github.io/2026/03/18/essay015/</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -525,6 +435,105 @@
   
   <url>
     <loc>https://emptydust.github.io/2026/03/19/essay016/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/03/20/essay017/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/03/25/essay018/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/03/27/essay019/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/03/19/essay020/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/05/01/essay021/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/04/01/essay022/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2025/03/22/first-time-k-song/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2024/12/28/hello-world/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2025/12/16/how-to-upload-pic-to-picbed-directly-in-vscode/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2025/05/21/os-7/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2025/05/22/os-8/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -578,6 +587,15 @@
   </url>
   
   <url>
+    <loc>https://emptydust.github.io/2026/10/13/study-2026-10-13-6c958ed3/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://emptydust.github.io/2026/10/13/study-2026-10-13-77e46e6a/</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -596,7 +614,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/10/13/study-2026-10-13-6c958ed3/</loc>
+    <loc>https://emptydust.github.io/2026/10/13/study-2026-10-13-ea6bd1fb/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -731,15 +749,6 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/10/13/study-2026-10-13-ea6bd1fb/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://emptydust.github.io/2026/10/16/study-2026-10-16-f5eaa4fe/</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -857,7 +866,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/05/study-2026-11-05-2f7bc0ad/</loc>
+    <loc>https://emptydust.github.io/2026/11/05/study-2026-11-05-38284217/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -866,7 +875,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/05/study-2026-11-05-38284217/</loc>
+    <loc>https://emptydust.github.io/2026/11/05/study-2026-11-05-2f7bc0ad/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -893,7 +902,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/05/study-2026-11-05-63edae2e/</loc>
+    <loc>https://emptydust.github.io/2026/11/05/study-2026-11-05-95fb7e77/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -902,7 +911,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/05/study-2026-11-05-95fb7e77/</loc>
+    <loc>https://emptydust.github.io/2026/11/05/study-2026-11-05-63edae2e/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -956,7 +965,25 @@
   </url>
   
   <url>
+    <loc>https://emptydust.github.io/2026/11/06/study-2026-11-06-6129ab4a/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://emptydust.github.io/2026/11/06/study-2026-11-06-6941b863/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/11/06/study-2026-11-06-bf704dec/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -974,25 +1001,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/06/study-2026-11-06-6129ab4a/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://emptydust.github.io/2026/11/07/study-2026-11-07-6fbbac92/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2026/11/06/study-2026-11-06-bf704dec/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1019,7 +1028,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/10/study-2026-11-10-85df097f/</loc>
+    <loc>https://emptydust.github.io/2026/11/10/study-2026-11-10-2ca2dec5/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1028,7 +1037,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/10/study-2026-11-10-2ca2dec5/</loc>
+    <loc>https://emptydust.github.io/2026/11/10/study-2026-11-10-85df097f/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1082,7 +1091,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/13/study-2026-11-13-ab054ed9/</loc>
+    <loc>https://emptydust.github.io/2026/11/13/study-2026-11-13-fd8c3842/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1091,7 +1100,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/13/study-2026-11-13-fd8c3842/</loc>
+    <loc>https://emptydust.github.io/2026/11/13/study-2026-11-13-ab054ed9/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1154,15 +1163,6 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/15/study-2026-11-15-4254f0d1/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://emptydust.github.io/2026/11/17/study-2026-11-17-70cbd219/</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -1172,16 +1172,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/18/study-2026-11-18-586a606f/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2026/11/19/study-2026-11-19-77933972/</loc>
+    <loc>https://emptydust.github.io/2026/11/15/study-2026-11-15-4254f0d1/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1199,7 +1190,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/20/study-2026-11-20-4e432922/</loc>
+    <loc>https://emptydust.github.io/2026/11/19/study-2026-11-19-77933972/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1208,7 +1199,16 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/24/study-2026-11-24-5b5023c4/</loc>
+    <loc>https://emptydust.github.io/2026/11/18/study-2026-11-18-586a606f/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/11/20/study-2026-11-20-4e432922/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1235,25 +1235,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/27/study-2026-11-27-20329170/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2026/11/27/study-2026-11-27-231f7aed/</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://emptydust.github.io/2026/11/27/study-2026-11-27-746a8d83/</loc>
+    <loc>https://emptydust.github.io/2026/11/24/study-2026-11-24-5b5023c4/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1271,7 +1253,7 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/2026/11/27/study-2026-11-27-7c3d3d94/</loc>
+    <loc>https://emptydust.github.io/2026/11/27/study-2026-11-27-231f7aed/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1281,6 +1263,33 @@
   
   <url>
     <loc>https://emptydust.github.io/2026/11/27/study-2026-11-27-61093157/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/11/27/study-2026-11-27-20329170/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/11/27/study-2026-11-27-746a8d83/</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://emptydust.github.io/2026/11/27/study-2026-11-27-7c3d3d94/</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -1458,14 +1467,14 @@
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/tags/%E5%A4%8D%E4%B9%A0%E8%AE%A1%E5%88%92/</loc>
+    <loc>https://emptydust.github.io/tags/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://emptydust.github.io/tags/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/</loc>
+    <loc>https://emptydust.github.io/tags/%E5%A4%8D%E4%B9%A0%E8%AE%A1%E5%88%92/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
