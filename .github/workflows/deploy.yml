@@ -60,6 +60,16 @@ jobs:
           # 如果以后需要 gulp，取消注释即可，不需要再安装 gulp-cli
           # npx gulp 
 
+      - name: 校验闲言碎语页面
+        run: |
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const html = fs.readFileSync('public/essay/index.html', 'utf8');
+          if (!html.includes('id="essay_page"') || !html.includes('class="bber-item"')) {
+            throw new Error('The essay page or its timeline entries are missing.');
+          }
+          NODE
+
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
         with:
